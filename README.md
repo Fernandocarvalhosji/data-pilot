@@ -11,9 +11,7 @@ Construí este projeto para praticar análise de vendas com Python. Organizei o 
 
 ## Dados
 
-Usei as planilhas BaseVendasCompleta.xlsx e CadastroProdutos.xlsx do desafio. A base de vendas contém itens de notas fiscais de janeiro a novembro de 2019. Para executar o projeto, preciso das duas planilhas originais.
-
-Considero cada nota fiscal distinta um pedido. A base não informa status, clientes ou cidades, então não calculo cancelamentos nem clientes únicos. Calculo a receita multiplicando a quantidade pelo valor unitário de cada item.
+Usei as planilhas BaseVendasCompleta.xlsx e CadastroProdutos.xlsx do desafio. A base de vendas contém itens de notas fiscais de janeiro a novembro de 2019. Para executar o projeto.
 
 ## Como executar no VS Code (Windows)
 
