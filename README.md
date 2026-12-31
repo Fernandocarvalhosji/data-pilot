@@ -1,6 +1,6 @@
 # Data Pilot
 
-Construí este projeto para praticar análise de vendas com Python. Organizei o aplicativo em um painel e uma conversa. Deixo o Python calcular as métricas e o modelo escolher a ferramenta e explicar o resultado.
+Construí este projeto para praticar análise de vendas com Python. Organizei o aplicativo em um painel e uma conversa.
 
 ## Funcionalidades
 
@@ -11,31 +11,31 @@ Construí este projeto para praticar análise de vendas com Python. Organizei o 
 
 ## Dados
 
-Usei as planilhas BaseVendasCompleta.xlsx e CadastroProdutos.xlsx do desafio. A base de vendas contém itens de notas fiscais de janeiro a novembro de 2019. Para executar o projeto.
+Usei as planilhas BaseVendasCompleta.xlsx e CadastroProdutos.xlsx do desafio. A base de vendas contém itens de notas fiscais de janeiro a novembro de 2019.
 
 ## Como executar no VS Code (Windows)
 
 ### 1. Baixar e abrir o projeto
 
-1. No GitHub, clico em **Code → Download ZIP** e extraio a pasta.
-2. No VS Code, acesso **File → Open Folder** e escolho a pasta que contém app.py e requirements.txt.
-3. Abro **Terminal → New Terminal**. Os comandos abaixo são executados nessa pasta, no PowerShell.
+1. No GitHub, clico em **Code → Download ZIP** e extraia a pasta.
+2. No VS Code, acesse **File → Open Folder** e escolha a pasta que contém app.py e requirements.txt.
+3. Abra **Terminal → New Terminal**.
 
 ### 2. Criar o ambiente Python
 
-Confiro se tenho Python 3.12 instalado.
+Confira se você já tem Python 3.12 instalado.
 
 ```powershell
 py -3.12 --version
 ```
 
-Se ele não estiver instalado e eu estiver usando o gerenciador do Python para Windows, posso instalá-lo com o comando abaixo. Também posso baixar o Python 3.12 em [python.org](https://www.python.org/downloads/).
+Se ele não estiver instalado execute o comando a baixo
 
 ```powershell
 py install 3.12
 ```
 
-Crio o ambiente virtual e instalo as dependências.
+Crie o ambiente virtual e instale as dependências.
 
 ```powershell
 py -3.12 -m venv .venv312
@@ -45,7 +45,7 @@ py -3.12 -m venv .venv312
 
 ### 3. Importar as planilhas
 
-Substituo os caminhos pelos locais reais dos meus arquivos. A importação gera os CSVs na pasta data.
+Substitua os caminhos pelos locais reais dos meus arquivos. A importação gera os CSVs na pasta data.
 
 ```powershell
 .\.venv312\Scripts\python.exe importar_excel.py "C:\caminho\BaseVendasCompleta.xlsx" "C:\caminho\CadastroProdutos.xlsx"
@@ -53,21 +53,19 @@ Substituo os caminhos pelos locais reais dos meus arquivos. A importação gera 
 
 ### 4. Configurar o OpenRouter
 
-Crio o arquivo .env a partir do exemplo e abro no Bloco de Notas.
+Crie o arquivo .env no Bloco de Notas.
 
 ```powershell
 Copy-Item .env.example .env
 notepad .env
 ```
 
-Preencho a chave obtida em [OpenRouter Keys](https://openrouter.ai/keys) e salvo o arquivo.
+Preencha o bloco de notas com a chave obtida em [OpenRouter Keys](https://openrouter.ai/keys) e salve o arquivo.
 
 ```env
 OPENROUTER_API_KEY=cole_sua_chave_aqui
 OPENROUTER_MODEL=openrouter/free
 ```
-
-Mantenho o .env local e uso apenas o .env.example no repositório. O painel funciona sem a chave, mas a conversa precisa dela e de acesso à internet.
 
 ### 5. Iniciar o painel
 
@@ -75,14 +73,14 @@ Mantenho o .env local e uso apenas o .env.example no repositório. O painel func
 .\.venv312\Scripts\python.exe -m streamlit run app.py
 ```
 
-Abro [http://localhost:8501](http://localhost:8501) no navegador. No menu lateral, alterno entre **Painel** e **Conversa**. Para encerrar o aplicativo, pressiono Ctrl + C no terminal.
+Abra [http://localhost:8501](http://localhost:8501) no navegador. No menu lateral, altere entre **Painel** e **Conversa**. Para encerrar o aplicativo, pressiono Ctrl + C no terminal.
 
 
 ### Se algo falhar
 
-- Se o pandas tentar compilar, confiro se estou usando o Python 3.12 do ambiente .venv312.
-- Se faltarem os CSVs, repito a importação com os caminhos das duas planilhas.
-- Se a conversa falhar, confiro se o arquivo se chama .env, se a chave foi preenchida e se reiniciei o Streamlit. Também posso tentar novamente quando o modelo gratuito estiver indisponível.
+- Se o pandas tentar compilar, confira se voce esta usando o Python 3.12 do ambiente .venv312.
+- Se faltarem os CSVs, repita a importação com os caminhos das duas planilhas.
+- Se a conversa falhar, confira se o arquivo se chama .env, se a chave foi preenchida e se reiniciou o Streamlit.
 
 ## Organização
 
