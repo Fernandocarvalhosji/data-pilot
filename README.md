@@ -77,7 +77,6 @@ Mantenho o .env local e uso apenas o .env.example no repositório. O painel func
 
 Abro [http://localhost:8501](http://localhost:8501) no navegador. No menu lateral, alterno entre **Painel** e **Conversa**. Para encerrar o aplicativo, pressiono Ctrl + C no terminal.
 
-Posso testar a conversa com a pergunta “Qual foi a receita total?”. Com a base completa e sem filtro, espero R$ 3.539.134,47 de receita, 10.958 pedidos e ticket médio de R$ 322,97.
 
 ### Se algo falhar
 
